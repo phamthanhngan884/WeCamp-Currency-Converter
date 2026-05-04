@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Currency Converter | Chuyển Đổi Tiền Tệ</title>
+    <meta name="description" content="Ứng dụng chuyển đổi tiền tệ hiện đại, nhanh chóng và chính xác với tỷ giá thời gian thực.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <p class="subtitle">Tỷ giá hối đoái thời gian thực</p>
+
+        <div class="quick-access">
+            <button class="quick-btn" data-currency="USD">USD</button>
+            <button class="quick-btn" data-currency="VND">VND</button>
+            <button class="quick-btn" data-currency="EUR">EUR</button>
+            <button class="quick-btn" data-currency="AUD">AUD</button>
+        </div>
+
+        <div class="converter-form">
+            <div class="input-group">
+                <label for="amount">Số tiền</label>
+                <input type="number" id="amount" value="1" min="0" placeholder="Nhập số tiền...">
+            </div>
+
+            <div class="currency-selectors">
+                <div class="input-group select-box">
+                    <label for="from-currency">Từ</label>
+                    <select id="from-currency">
+                        <!-- Currencies will be populated by JS -->
+                    </select>
+                </div>
+
+                <button class="swap-btn" id="swap-btn" title="Đổi chiều">
+                    <i data-lucide="repeat"></i>
+                </button>
+
+                <div class="input-group select-box">
+                    <label for="to-currency">Sang</label>
+                    <select id="to-currency">
+                        <!-- Currencies will be populated by JS -->
+                    </select>
+                </div>
+            </div>
+
+            <button class="convert-btn" id="convert-btn">
+                Chuyển đổi ngay
+            </button>
+        </div>
+
+        <div class="result-container" id="result-container">
+            <div class="rate-info" id="rate-info">1 USD = 25,450 VND</div>
+            <div class="converted-amount" id="converted-amount">25,450 VND</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
